@@ -1,0 +1,1514 @@
+[
+  {
+    "label": "Before",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-simple-500.png",
+    "measurements": {
+      "viewport": {
+        "width": 500,
+        "height": 360
+      },
+      "documentScrollWidth": 500,
+      "bodyScrollWidth": 500,
+      "frame": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "268px 232px",
+        "gridTemplateRows": "268px 56px"
+      },
+      "board": {
+        "clientWidth": 268,
+        "scrollWidth": 268,
+        "offsetWidth": 268,
+        "left": 0,
+        "right": 268,
+        "width": 268,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 268,
+        "scrollWidth": 268,
+        "offsetWidth": 268,
+        "left": 0,
+        "right": 268,
+        "width": 268,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 232,
+        "scrollWidth": 232,
+        "offsetWidth": 232,
+        "left": 268,
+        "right": 500,
+        "width": 232,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-simple-500.png",
+    "measurements": {
+      "viewport": {
+        "width": 500,
+        "height": 360
+      },
+      "documentScrollWidth": 500,
+      "bodyScrollWidth": 500,
+      "frame": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "500px",
+        "gridTemplateRows": "220px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-players-500.png",
+    "measurements": {
+      "viewport": {
+        "width": 500,
+        "height": 360
+      },
+      "documentScrollWidth": 500,
+      "bodyScrollWidth": 500,
+      "frame": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "248px 252px",
+        "gridTemplateRows": "28px 248px 28px 56px"
+      },
+      "board": {
+        "clientWidth": 248,
+        "scrollWidth": 248,
+        "offsetWidth": 248,
+        "left": 0,
+        "right": 248,
+        "width": 248,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 248,
+        "scrollWidth": 248,
+        "offsetWidth": 248,
+        "left": 0,
+        "right": 248,
+        "width": 248,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 252,
+        "scrollWidth": 252,
+        "offsetWidth": 252,
+        "left": 248,
+        "right": 500,
+        "width": 252,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-players-500.png",
+    "measurements": {
+      "viewport": {
+        "width": 500,
+        "height": 360
+      },
+      "documentScrollWidth": 500,
+      "bodyScrollWidth": 500,
+      "frame": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "500px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 500,
+        "scrollWidth": 500,
+        "offsetWidth": 500,
+        "left": 0,
+        "right": 500,
+        "width": 500,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-simple-480.png",
+    "measurements": {
+      "viewport": {
+        "width": 480,
+        "height": 360
+      },
+      "documentScrollWidth": 480,
+      "bodyScrollWidth": 480,
+      "frame": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "248px 232px",
+        "gridTemplateRows": "248px 56px"
+      },
+      "board": {
+        "clientWidth": 248,
+        "scrollWidth": 248,
+        "offsetWidth": 248,
+        "left": 0,
+        "right": 248,
+        "width": 248,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 248,
+        "scrollWidth": 248,
+        "offsetWidth": 248,
+        "left": 0,
+        "right": 248,
+        "width": 248,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 232,
+        "scrollWidth": 232,
+        "offsetWidth": 232,
+        "left": 248,
+        "right": 480,
+        "width": 232,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-simple-480.png",
+    "measurements": {
+      "viewport": {
+        "width": 480,
+        "height": 360
+      },
+      "documentScrollWidth": 480,
+      "bodyScrollWidth": 480,
+      "frame": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "480px",
+        "gridTemplateRows": "220px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-players-480.png",
+    "measurements": {
+      "viewport": {
+        "width": 480,
+        "height": 360
+      },
+      "documentScrollWidth": 480,
+      "bodyScrollWidth": 480,
+      "frame": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "248px 232px",
+        "gridTemplateRows": "28px 248px 28px 56px"
+      },
+      "board": {
+        "clientWidth": 248,
+        "scrollWidth": 248,
+        "offsetWidth": 248,
+        "left": 0,
+        "right": 248,
+        "width": 248,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 248,
+        "scrollWidth": 248,
+        "offsetWidth": 248,
+        "left": 0,
+        "right": 248,
+        "width": 248,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 232,
+        "scrollWidth": 232,
+        "offsetWidth": 232,
+        "left": 248,
+        "right": 480,
+        "width": 232,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-players-480.png",
+    "measurements": {
+      "viewport": {
+        "width": 480,
+        "height": 360
+      },
+      "documentScrollWidth": 480,
+      "bodyScrollWidth": 480,
+      "frame": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "480px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "offsetWidth": 480,
+        "left": 0,
+        "right": 480,
+        "width": 480,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-simple-451.png",
+    "measurements": {
+      "viewport": {
+        "width": 451,
+        "height": 360
+      },
+      "documentScrollWidth": 451,
+      "bodyScrollWidth": 451,
+      "frame": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "219px 232px",
+        "gridTemplateRows": "219px 56px"
+      },
+      "board": {
+        "clientWidth": 219,
+        "scrollWidth": 219,
+        "offsetWidth": 219,
+        "left": 0,
+        "right": 219,
+        "width": 219,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 219,
+        "scrollWidth": 219,
+        "offsetWidth": 219,
+        "left": 0,
+        "right": 219,
+        "width": 219,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 232,
+        "scrollWidth": 232,
+        "offsetWidth": 232,
+        "left": 219,
+        "right": 451,
+        "width": 232,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-simple-451.png",
+    "measurements": {
+      "viewport": {
+        "width": 451,
+        "height": 360
+      },
+      "documentScrollWidth": 451,
+      "bodyScrollWidth": 451,
+      "frame": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "451px",
+        "gridTemplateRows": "220px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-players-451.png",
+    "measurements": {
+      "viewport": {
+        "width": 451,
+        "height": 360
+      },
+      "documentScrollWidth": 451,
+      "bodyScrollWidth": 451,
+      "frame": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "219px 232px",
+        "gridTemplateRows": "28px 219px 28px 56px"
+      },
+      "board": {
+        "clientWidth": 219,
+        "scrollWidth": 219,
+        "offsetWidth": 219,
+        "left": 0,
+        "right": 219,
+        "width": 219,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 219,
+        "scrollWidth": 219,
+        "offsetWidth": 219,
+        "left": 0,
+        "right": 219,
+        "width": 219,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 232,
+        "scrollWidth": 232,
+        "offsetWidth": 232,
+        "left": 219,
+        "right": 451,
+        "width": 232,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-players-451.png",
+    "measurements": {
+      "viewport": {
+        "width": 451,
+        "height": 360
+      },
+      "documentScrollWidth": 451,
+      "bodyScrollWidth": 451,
+      "frame": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "451px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 451,
+        "scrollWidth": 451,
+        "offsetWidth": 451,
+        "left": 0,
+        "right": 451,
+        "width": 451,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-simple-450.png",
+    "measurements": {
+      "viewport": {
+        "width": 450,
+        "height": 360
+      },
+      "documentScrollWidth": 450,
+      "bodyScrollWidth": 450,
+      "frame": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "220px",
+        "gridTemplateRows": "220px 56px 18px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-simple-450.png",
+    "measurements": {
+      "viewport": {
+        "width": 450,
+        "height": 360
+      },
+      "documentScrollWidth": 450,
+      "bodyScrollWidth": 450,
+      "frame": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "450px",
+        "gridTemplateRows": "220px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-players-450.png",
+    "measurements": {
+      "viewport": {
+        "width": 450,
+        "height": 360
+      },
+      "documentScrollWidth": 450,
+      "bodyScrollWidth": 450,
+      "frame": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "200px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-players-450.png",
+    "measurements": {
+      "viewport": {
+        "width": 450,
+        "height": 360
+      },
+      "documentScrollWidth": 450,
+      "bodyScrollWidth": 450,
+      "frame": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "450px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 450,
+        "scrollWidth": 450,
+        "offsetWidth": 450,
+        "left": 0,
+        "right": 450,
+        "width": 450,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-simple-420.png",
+    "measurements": {
+      "viewport": {
+        "width": 420,
+        "height": 360
+      },
+      "documentScrollWidth": 420,
+      "bodyScrollWidth": 420,
+      "frame": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "220px",
+        "gridTemplateRows": "220px 56px 18px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-simple-420.png",
+    "measurements": {
+      "viewport": {
+        "width": 420,
+        "height": 360
+      },
+      "documentScrollWidth": 420,
+      "bodyScrollWidth": 420,
+      "frame": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "420px",
+        "gridTemplateRows": "220px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-players-420.png",
+    "measurements": {
+      "viewport": {
+        "width": 420,
+        "height": 360
+      },
+      "documentScrollWidth": 420,
+      "bodyScrollWidth": 420,
+      "frame": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "200px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-players-420.png",
+    "measurements": {
+      "viewport": {
+        "width": 420,
+        "height": 360
+      },
+      "documentScrollWidth": 420,
+      "bodyScrollWidth": 420,
+      "frame": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "420px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 420,
+        "scrollWidth": 420,
+        "offsetWidth": 420,
+        "left": 0,
+        "right": 420,
+        "width": 420,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-simple-360.png",
+    "measurements": {
+      "viewport": {
+        "width": 360,
+        "height": 360
+      },
+      "documentScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "frame": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "220px",
+        "gridTemplateRows": "220px 56px 18px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "simple",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-simple-360.png",
+    "measurements": {
+      "viewport": {
+        "width": 360,
+        "height": 360
+      },
+      "documentScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "frame": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "360px",
+        "gridTemplateRows": "220px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 220,
+        "scrollWidth": 220,
+        "offsetWidth": 220,
+        "left": 0,
+        "right": 220,
+        "width": 220,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "Before",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/before-players-360.png",
+    "measurements": {
+      "viewport": {
+        "width": 360,
+        "height": 360
+      },
+      "documentScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "frame": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "200px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  },
+  {
+    "label": "After",
+    "kind": "players",
+    "imagePath": "/Users/m.milosevic/projects/oss/oss-artifacts/pgn-viewer-lpv-narrow-layout/after-players-360.png",
+    "measurements": {
+      "viewport": {
+        "width": 360,
+        "height": 360
+      },
+      "documentScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "frame": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "lpv": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "360px",
+        "gridTemplateRows": "28px 200px 28px 56px 84px"
+      },
+      "board": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "controls": {
+        "clientWidth": 200,
+        "scrollWidth": 200,
+        "offsetWidth": 200,
+        "left": 0,
+        "right": 200,
+        "width": 200,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      },
+      "side": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "offsetWidth": 360,
+        "left": 0,
+        "right": 360,
+        "width": 360,
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none"
+      }
+    }
+  }
+]
